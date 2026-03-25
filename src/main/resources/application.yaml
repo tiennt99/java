@@ -1,0 +1,12 @@
+server:
+  port: 8088
+  servlet:
+    context-path: /demo
+
+spring:
+  datasource:
+    url: "jdbc:postgresql://localhost:5432/demo"
+    username: odoo
+    password: odoo
+  flyway:
+    enabled: true
